@@ -1,0 +1,27 @@
+{
+  "year": 2001,
+  "number": 2961,
+  "url": "https://api.et.gr/apiLAW/1/2001/2961/pdf",
+  "source_sha256": "97a2c405a40c164539922e7fdd5309ec29ce1d56a1699676b668b3d43ef7401b",
+  "published": "2001-11-22",
+  "in_force": "2001-11-22",
+  "clause": "Η ισχύς του παρόντος, πλην των διατάξεων για τις οποίες ορίζεται διαφορετικά αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": true,
+  "pages": 60,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 27820,
+    "known_ratio": 0.9581,
+    "junk_ratio": 0.0001,
+    "legacy": {
+      "ambiguous_words": 16190,
+      "unresolved": 67,
+      "words": 28404,
+      "known": 27228
+    }
+  }
+}
