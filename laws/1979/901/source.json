@@ -1,0 +1,30 @@
+{
+  "year": 1979,
+  "number": 901,
+  "url": "https://api.et.gr/apiLAW/1/1979/901/pdf",
+  "source_sha256": "810bdf49f0133bae8b4a64fe592523374decbf66877dbed95e26b6e3ec560648",
+  "published": "1979-05-02",
+  "in_force": "1979-05-02",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 8,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 662,
+    "known_ratio": 0.8097,
+    "junk_ratio": 0.0009,
+    "unreadable_pages": [],
+    "law_pages": 3,
+    "glyph_decoded_pages": {
+      "1": "calibri.ttf",
+      "2": "calibri.ttf",
+      "5": "calibri.ttf",
+      "6": "calibri.ttf"
+    },
+    "odd_ratio": 0.03808
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
