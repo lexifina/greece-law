@@ -1,0 +1,27 @@
+{
+  "year": 2002,
+  "number": 3002,
+  "url": "https://api.et.gr/apiLAW/1/2002/3002/pdf",
+  "source_sha256": "535c5a8a6d1c695a5df567798bb6f4c05f33e0047780bc4aee0b679a9e1518d7",
+  "published": "2002-04-08",
+  "in_force": "2002-04-08",
+  "clause": "Η ισχύς του παρόντος Nόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και του Πρωτοκόλλου που κυρώνεται από την πλήρωση των προϋποθέσεων του άρθρου 2 παράγραφος 2 και 3 αυτού.",
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 711,
+    "known_ratio": 0.9578,
+    "junk_ratio": 0.0,
+    "legacy": {
+      "ambiguous_words": 563,
+      "unresolved": 6,
+      "words": 1077,
+      "known": 1039
+    }
+  }
+}
