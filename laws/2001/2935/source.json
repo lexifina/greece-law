@@ -1,0 +1,27 @@
+{
+  "year": 2001,
+  "number": 2935,
+  "url": "https://api.et.gr/apiLAW/1/2001/2935/pdf",
+  "source_sha256": "bc113223a71b945342e2a121a4e56b61c4b5c5fb9d333729b9c29034cacbe992",
+  "published": "2001-07-19",
+  "in_force": "2001-07-19",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από την ημερομηνία της δημοσίευσής του στην Εφημερίδα της Κυβερνήσεως, με εξαίρεση τις διατάξεις εκείνες που προβλέπουν την έκδοση εκτελεστικών διατάξεων, οι οποίες τίθενται σε ισχύ με την έκδοσή τους και όχι πέραν του εξαμήνου από την ημερομηνία έναρξης ισχύος του παρόντος νόμου.",
+  "in_force_general_day": false,
+  "pages": 40,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 26929,
+    "known_ratio": 0.9582,
+    "junk_ratio": 0.0,
+    "legacy": {
+      "ambiguous_words": 15889,
+      "unresolved": 75,
+      "words": 27431,
+      "known": 26295
+    }
+  }
+}
