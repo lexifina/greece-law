@@ -1,0 +1,31 @@
+{
+  "year": 1976,
+  "number": 434,
+  "url": "https://api.et.gr/apiLAW/1/1976/434/pdf",
+  "source_sha256": "5787e13c8b297000f3a9da65e609a4d98e933796c13ccba441f7bb7c7b7b57b5",
+  "published": "1976-09-14",
+  "in_force": "1976-09-14",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 8,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 4318,
+    "known_ratio": 0.7876,
+    "junk_ratio": 0.0043,
+    "unreadable_pages": [],
+    "law_pages": 8,
+    "glyph_decoded_pages": {
+      "1": "calibri.ttf",
+      "2": "calibri.ttf",
+      "5": "calibri.ttf",
+      "7": "calibri.ttf",
+      "8": "calibri.ttf"
+    },
+    "odd_ratio": 0.06723
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
