@@ -1,0 +1,27 @@
+{
+  "year": 2001,
+  "number": 2911,
+  "url": "https://api.et.gr/apiLAW/1/2001/2911/pdf",
+  "source_sha256": "be9f69d8dfded868ea7c2ca9a7ee9bcf61565bb3579cd5a6ae13ffbb362c9b06",
+  "published": "2001-05-09",
+  "in_force": "2001-05-09",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και της Συμφωνίας που κυρώνεται από την πλήρωση των προϋποθέσεων του άρθρου 11 αυτής.",
+  "in_force_general_day": false,
+  "pages": 28,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 2616,
+    "known_ratio": 0.948,
+    "junk_ratio": 0.0,
+    "legacy": {
+      "ambiguous_words": 1398,
+      "unresolved": 11,
+      "words": 2764,
+      "known": 2628
+    }
+  }
+}
