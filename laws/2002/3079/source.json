@@ -1,0 +1,27 @@
+{
+  "year": 2002,
+  "number": 3079,
+  "url": "https://api.et.gr/apiLAW/1/2002/3079/pdf",
+  "source_sha256": "eee971077867f60cd750fad3704222a2ce6604626cc98195f82510c976ddcfc4",
+  "published": "2002-12-10",
+  "in_force": "2002-12-10",
+  "clause": "Η ισχύς του νόμου αυτού αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": false,
+  "pages": 52,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 32772,
+    "known_ratio": 0.965,
+    "junk_ratio": 0.0,
+    "legacy": {
+      "ambiguous_words": 19466,
+      "unresolved": 97,
+      "words": 33348,
+      "known": 32194
+    }
+  }
+}
