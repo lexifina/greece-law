@@ -1,0 +1,27 @@
+{
+  "year": 1983,
+  "number": 1330,
+  "url": "https://api.et.gr/apiLAW/1/1983/1330/pdf",
+  "source_sha256": "24d6f2a783f82a6713059d9d6a9828b7d419778dd55110c262667661e1dbb43f",
+  "published": "1983-02-21",
+  "in_force": "1983-02-21",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 869,
+    "known_ratio": 0.7687,
+    "junk_ratio": 0.0051,
+    "unreadable_pages": [],
+    "law_pages": 3,
+    "glyph_decoded_pages": {
+      "2": "calibri.ttf"
+    },
+    "odd_ratio": 0.06163
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
