@@ -1,0 +1,27 @@
+{
+  "year": 2003,
+  "number": 3124,
+  "url": "https://api.et.gr/apiLAW/1/2003/3124/pdf",
+  "source_sha256": "6768be4995ab792c12743ce71c4b17963f5d66c58e129d2eca9918d31305beed",
+  "published": "2003-03-14",
+  "in_force": "2003-03-14",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και της Συμφωνίας που κυρώνεται από την πλήρωση των προϋποθέσεων του άρθρου 109 αυτής.",
+  "in_force_general_day": false,
+  "pages": 404,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 28108,
+    "known_ratio": 0.9509,
+    "junk_ratio": 0.0003,
+    "legacy": {
+      "ambiguous_words": 16043,
+      "unresolved": 196,
+      "words": 29991,
+      "known": 28611
+    }
+  }
+}
