@@ -1,0 +1,27 @@
+{
+  "year": 1975,
+  "number": 222,
+  "url": "https://api.et.gr/apiLAW/1/1975/222/pdf",
+  "source_sha256": "4cb1efb64602884e491338e1775e1ad5d0cbe7d33640e1404009c6ad8c9e0a74",
+  "published": "1975-11-25",
+  "in_force": "1975-11-25",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 2,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 490,
+    "known_ratio": 0.8143,
+    "junk_ratio": 0.003,
+    "unreadable_pages": [],
+    "law_pages": 2,
+    "glyph_decoded_pages": {
+      "1": "calibri.ttf"
+    },
+    "odd_ratio": 0.05763
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
