@@ -1,0 +1,27 @@
+{
+  "year": 2003,
+  "number": 3185,
+  "url": "https://api.et.gr/apiLAW/1/2003/3185/pdf",
+  "source_sha256": "2173a09d6c9e2353f4ffb40e0e7a3b4807ce5e472219298730e04338da59786b",
+  "published": "2003-09-26",
+  "in_force": "2003-09-26",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως, εκτός αν ορίζεται διαφορετικά σε επί μέρους διατάξεις του.",
+  "in_force_general_day": true,
+  "pages": 16,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 8654,
+    "known_ratio": 0.9579,
+    "junk_ratio": 0.0002,
+    "legacy": {
+      "ambiguous_words": 5263,
+      "unresolved": 24,
+      "words": 8724,
+      "known": 8360
+    }
+  }
+}
