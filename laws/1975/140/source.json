@@ -1,0 +1,36 @@
+{
+  "year": 1975,
+  "number": 140,
+  "url": "https://api.et.gr/apiLAW/1/1975/140/pdf",
+  "source_sha256": "91b9b5c9b215f7c6c9456b0db4f5b2fe7bdb4ecd142b32386a52ee1741902796",
+  "published": "1975-08-28",
+  "in_force": "1975-08-28",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 16,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 2391,
+    "known_ratio": 0.7248,
+    "junk_ratio": 0.0036,
+    "unreadable_pages": [],
+    "law_pages": 9,
+    "glyph_decoded_pages": {
+      "5": "calibri.ttf",
+      "6": "calibri.ttf",
+      "7": "calibri.ttf",
+      "8": "calibri.ttf",
+      "9": "calibri.ttf",
+      "10": "calibri.ttf",
+      "11": "calibri.ttf",
+      "12": "calibri.ttf",
+      "13": "calibri.ttf",
+      "14": "calibri.ttf"
+    },
+    "odd_ratio": 0.04767
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
