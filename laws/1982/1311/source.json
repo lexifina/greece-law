@@ -1,0 +1,32 @@
+{
+  "year": 1982,
+  "number": 1311,
+  "url": "https://api.et.gr/apiLAW/1/1982/1311/pdf",
+  "source_sha256": "53972cc434f235b841d4b24f6268a90f9d8021404c33530d03e0082d99611554",
+  "published": "1982-12-31",
+  "in_force": "1982-12-31",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 8,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 231,
+    "known_ratio": 0.9177,
+    "junk_ratio": 0.0004,
+    "unreadable_pages": [
+      4
+    ],
+    "law_pages": 5,
+    "glyph_decoded_pages": {
+      "2": "cambria.ttc"
+    },
+    "odd_ratio": 0.01189
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)",
+  "unreadable_pages": [
+    4
+  ]
+}
