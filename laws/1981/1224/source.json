@@ -1,0 +1,30 @@
+{
+  "year": 1981,
+  "number": 1224,
+  "url": "https://api.et.gr/apiLAW/1/1981/1224/pdf",
+  "source_sha256": "91b64d0dd1b3cd7dfe77d1d671e4730581e4761f11f057dd3f1bf12d9edd6f70",
+  "published": "1981-12-31",
+  "in_force": "1981-12-31",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 8,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 1879,
+    "known_ratio": 0.8015,
+    "junk_ratio": 0.0047,
+    "unreadable_pages": [],
+    "law_pages": 5,
+    "glyph_decoded_pages": {
+      "3": "calibri.ttf",
+      "6": "calibri.ttf",
+      "7": "calibri.ttf",
+      "8": "calibri.ttf"
+    },
+    "odd_ratio": 0.06515
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
