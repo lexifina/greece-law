@@ -1,0 +1,27 @@
+{
+  "year": 2003,
+  "number": 3164,
+  "url": "https://api.et.gr/apiLAW/1/2003/3164/pdf",
+  "source_sha256": "f709e9ae3508ce59a57b6d5a8bc249088ba072b896e1a078a0d728fcc0ba8bfc",
+  "published": "2003-07-02",
+  "in_force": "2003-07-02",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει οκτώ (8) μήνες από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως, με εξαίρεση τα άρθρα 31 έως και 35, των οποίων η ισχύς αρχίζει από τη δημοσίευση του νόμου αυτού στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": false,
+  "pages": 40,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 14050,
+    "known_ratio": 0.9651,
+    "junk_ratio": 0.0001,
+    "legacy": {
+      "ambiguous_words": 8026,
+      "unresolved": 20,
+      "words": 14145,
+      "known": 13655
+    }
+  }
+}
