@@ -1,0 +1,27 @@
+{
+  "year": 1984,
+  "number": 1466,
+  "url": "https://api.et.gr/apiLAW/1/1984/1466/pdf",
+  "source_sha256": "d6fee5831c182595b3270da40f70fa59567b09b59fe2fbff7387be62b0476716",
+  "published": "1984-06-16",
+  "in_force": "1984-06-16",
+  "clause": "Η ισχύς του νόμου αυτού αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": false,
+  "pages": 24,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 2031,
+    "known_ratio": 0.9793,
+    "junk_ratio": 0.0003,
+    "unreadable_pages": [],
+    "law_pages": 8,
+    "glyph_decoded_pages": {
+      "7": "calibri.ttf"
+    },
+    "odd_ratio": 0.0
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
