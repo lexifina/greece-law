@@ -1,0 +1,27 @@
+{
+  "year": 2001,
+  "number": 2957,
+  "url": "https://api.et.gr/apiLAW/1/2001/2957/pdf",
+  "source_sha256": "4dd2810878216e9f7126a5fbc70763f08065f11a01bbe84d5f60707e8f61db16",
+  "published": "2001-11-12",
+  "in_force": "2001-11-12",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσ;h του στην Εφημερίδα της Κυβερνήσεως και της Σύμβασης που κυρώνεται από την πλήρωση των προϋποθέσεων του άρθρου 15 παρ.",
+  "in_force_general_day": false,
+  "pages": 20,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 2473,
+    "known_ratio": 0.9644,
+    "junk_ratio": 0.0003,
+    "legacy": {
+      "ambiguous_words": 1545,
+      "unresolved": 16,
+      "words": 2875,
+      "known": 2778
+    }
+  }
+}
