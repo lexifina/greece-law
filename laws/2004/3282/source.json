@@ -1,0 +1,27 @@
+{
+  "year": 2004,
+  "number": 3282,
+  "url": "https://api.et.gr/apiLAW/1/2004/3282/pdf",
+  "source_sha256": "7fe734815d8f09a2a1ae04bb36e074b28f8d34522fe185e0d44e9f31ca6c3815",
+  "published": "2004-11-01",
+  "in_force": "2004-11-01",
+  "clause": "Η ισχύς του νόμου αυτού αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 2204,
+    "known_ratio": 0.9592,
+    "junk_ratio": 0.0003,
+    "legacy": {
+      "ambiguous_words": 1199,
+      "unresolved": 10,
+      "words": 2232,
+      "known": 2141
+    }
+  }
+}
