@@ -1,0 +1,31 @@
+{
+  "year": 1978,
+  "number": 799,
+  "url": "https://api.et.gr/apiLAW/1/1978/799/pdf",
+  "source_sha256": "e75c93d425be6bbe91ff158a0d556b2daf6b823b10d9d5d7860861bd2b7335d9",
+  "published": "1978-07-28",
+  "in_force": "1978-07-28",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 8,
+  "images": [],
+  "text": "text by OCR (Surya 0.17, GPU) of the ΦΕΚ scan (the PDF has no text layer): from the law heading to the promulgation line; page breaks as form feeds; running heads and page numbers removed. OCR text, not proofread: check the scan for anything that matters",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (owner approval, 2026-11-15).",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 3604,
+    "known_ratio": 0.798,
+    "junk_ratio": 0.0025,
+    "unreadable_pages": [],
+    "law_pages": 7,
+    "glyph_decoded_pages": {
+      "1": "calibri.ttf",
+      "2": "calibri.ttf",
+      "3": "calibri.ttf",
+      "4": "calibri.ttf",
+      "5": "calibri.ttf"
+    },
+    "odd_ratio": 0.06368
+  },
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)"
+}
