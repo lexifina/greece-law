@@ -1,0 +1,27 @@
+{
+  "year": 2002,
+  "number": 3025,
+  "url": "https://api.et.gr/apiLAW/1/2002/3025/pdf",
+  "source_sha256": "ca1631c43f23d22a846ce1ea8f85498bf59d8fdf88696a8636f979411b21def0",
+  "published": "2002-06-25",
+  "in_force": "2002-06-25",
+  "clause": "Η ισχύς του παρόντος νομού αρχίζει από τη δημοσίευση στην Εφημερίδα της Κυβερνήσεως και της Συμβασης που κυρώνεται από την πλήρωση των προϋποθέσεων της δεύτερης παραγράφου του άρθρου 33 αυτής, Παραγγέλλομε τη δημοσίευση του παρόντος στην Εφημερίδα της Κυβερνήσεως και την εκτέλεσή του ως νόμου του Κράτους.",
+  "in_force_general_day": false,
+  "pages": 16,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 3969,
+    "known_ratio": 0.9569,
+    "junk_ratio": 0.0001,
+    "legacy": {
+      "ambiguous_words": 2447,
+      "unresolved": 29,
+      "words": 4385,
+      "known": 4207
+    }
+  }
+}
