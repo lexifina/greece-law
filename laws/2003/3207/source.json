@@ -1,0 +1,27 @@
+{
+  "year": 2003,
+  "number": 3207,
+  "url": "https://api.et.gr/apiLAW/1/2003/3207/pdf",
+  "source_sha256": "19b086ce2ad3454f7a3741c154b9687752c80c8c44a7496e2df71d56247f22f3",
+  "published": "2003-12-24",
+  "in_force": "2003-12-24",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 56,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 16000,
+    "known_ratio": 0.9535,
+    "junk_ratio": 0.0002,
+    "legacy": {
+      "ambiguous_words": 9411,
+      "unresolved": 121,
+      "words": 16115,
+      "known": 15371
+    }
+  }
+}
