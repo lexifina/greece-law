@@ -1,0 +1,27 @@
+{
+  "year": 2004,
+  "number": 3250,
+  "url": "https://api.et.gr/apiLAW/1/2004/3250/pdf",
+  "source_sha256": "fa787b0e5234ef77944cd29f1f023a43643054bd613ca16e41d3fd9866a8224d",
+  "published": "2004-07-07",
+  "in_force": "2004-07-07",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 2674,
+    "known_ratio": 0.9637,
+    "junk_ratio": 0.0,
+    "legacy": {
+      "ambiguous_words": 1636,
+      "unresolved": 14,
+      "words": 2702,
+      "known": 2604
+    }
+  }
+}
