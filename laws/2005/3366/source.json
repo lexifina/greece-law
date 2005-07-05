@@ -1,0 +1,27 @@
+{
+  "year": 2005,
+  "number": 3366,
+  "url": "https://api.et.gr/apiLAW/1/2005/3366/pdf",
+  "source_sha256": "4220ea6d97ce5b6e0c0ff10756bbd82467ec14bfa2edd05bc2f4a509e855470d",
+  "published": "2005-07-05",
+  "in_force": "2005-07-05",
+  "clause": "Η ισχύς του νόμου αυτού αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως.",
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding": "the ΦΕΚ font stores Windows-1253 codes; they were mapped back to Greek letters, the three glyphs two encodings share (ρ/ζ, ι/Ψ, ί/ϋ) chosen word by word against a Greek word list",
+  "text_check": {
+    "encoding": "legacy Greek font (Windows-1253 codes) decoded",
+    "greek_words": 1685,
+    "known_ratio": 0.9608,
+    "junk_ratio": 0.0001,
+    "legacy": {
+      "ambiguous_words": 1135,
+      "unresolved": 9,
+      "words": 2108,
+      "known": 2033
+    }
+  }
+}
