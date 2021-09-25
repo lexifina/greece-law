@@ -1,0 +1,25 @@
+{
+  "act": "ν. 1763/1988",
+  "year": 1988,
+  "number": 1763,
+  "title": "Στρατολογία των Ελλήνων. Με το άρθρ. 3 του Νόμ. 3036/22-23 Ιουλ. 2002 (ΦΕΚ Α΄171) κατωτ. αριθ. 107, ορίστηκε ότι: «Όπου, στο Νόμ. 1763/1998 (ΦΕΚ Α΄57) όπως ισχύει σήμερα ορίζεται ως όριο το 50ό έτος της ηλικίας, μειώνεται στο 45ο έτος Υπόχρεοι σε στράτευση «Άρθρ.1.-1.΄Ολοι οι Έλληνες από την 1η Ιανο",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "validation",
+      "row": 2815,
+      "volume_label": 25
+    }
+  ],
+  "enacted_header": "της 24/24 Μαρτ.1988 (ΦΕΚ Α΄ 57)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 8401,
+    "known_ratio": 0.9976
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
