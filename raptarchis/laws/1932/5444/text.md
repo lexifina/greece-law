@@ -1,0 +1,7 @@
+# ν. 5444/1932: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+3. ΝΟΜΟΣ 5444 της 28 Απρ./13 Μαΐου 1932 (ΦΕΚ Α΄ 154) Περί παραδόσεως του Αρχείου του καταργηθέντος Αρχειοφυλακείου Παξών εις την κοινότητα Γαΐου (Παξών).
+
+Άρθρον μόνον.-Το εδάφ. β΄ του άρθρου μόνου του Ν.Δ. της 27 Σεπτ. 1925 «περί καταργήσεως του Αρχειοφυλακείου Παξών» ως και το άρθρ. 6 του Νόμ. 4241 του έτους 1929 καταργούνται. Ολόκληρον το αρχείον του δια του εδαφ. Α΄ του άρθρου μόνου του Ν.Δ. της 27 Σεπτ. 1925 καταργηθέντος Αρχειοφυλακείου Παξών παραδοθήσεται εις τον Πρόεδρον της Κοινότητος Γαΐου (Παξών), ο οποίος εφεξής θα εκπληροί τα κατά τας κειμένας διατάξεις καθήκοντα του Αρχειοφύλακος εν τη επαρχία Παξών. Ήδη προβλέπεται θέσις Αρχειοφύλακος Παξών δια του οργανισμού Υπ. Εσωτερικών (βλ. κατωτ. Β.Δ. 864/1960).
