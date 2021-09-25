@@ -1,0 +1,7 @@
+# ν. 2356/1953: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+14. ΝΟΜΟΣ υπ’ αριθ. 2356 της 30 Μαρτ./2 Απρ. 1953 Περί μηνιαίας περιθάλψεως αποχωρούντων Αρχιερέων ένεκα νόσου ή γήρατος.
+
+Άρθρον μόνον.–Εις τους λόγω νόσου ή γήρατος οπωσδήποτε αποχωρούντας της ενεργού υπηρεσίας Αρχιερείς της Εκκλησίας της Ελλάδος έχοντας δεκαπενταετή τουλάχιστον αρχιερατείαν, παρέχεται εκ του ΟΔΕΠ, πλην της υπό του άρθρ. 36 του Νόμ. 671 της 25ης Σεπτ. 1943 «περί Καταστατικού Χάρτου της Εκκλησίας της Ελλάδος», προβλεπομένης μηνιαίας ισοβίου περιθάλψεως, ισουμένης προς τας εκάστοτε μηνιαίας αποδοχάς των εν ενεργεία ομοιβάθμων των, (επί πλέον και επίδομα στέγης και υπηρεσίας, καθοριζόμενον, υπό της Ιεράς Συνόδου και μη δυνάμενον να υπερβή το ήμισυ των εκάστοτε αποδοχών του εν ενεργεία Αρχιερέως.) Το επίδομα στέγης κατηργήθη δια της παρ.1 άρθρ.7 Α.Ν. 137/1967 (κατωτ. σελ. 102,03).
