@@ -1,0 +1,25 @@
+{
+  "act": "ν. 3875/1929",
+  "year": 1929,
+  "number": 3875,
+  "title": "Περί συστάσεως οικοδομικών συνεταιρισμών αστών προσφύγων. Αι διατάξεις του Νόμου τούτου και των: α)Νόμ. 4910 της 31 Μαρτ./8 Απρ. 1931 περί διαθέσεως οικοπέδων συνοικισμού Νέας Χαλκηδόνος,  β)Νόμ. 5160 της 15 Ιουλ./7 Αυγ. 1931 περί δωρεάν παραχωρήσεως οικοπέδου δια κοινωφελείς σκοπούς. Σελ. 288 γ)Νόμ",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 11115,
+      "volume_label": 0
+    }
+  ],
+  "enacted_header": "της 7/11 Φεβρ. 1929 (ΦΕΚ Α΄ 47)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 174,
+    "known_ratio": 0.9885
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
