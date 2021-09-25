@@ -1,0 +1,7 @@
+# ν. 2361/1953: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+17α. ΝΟΜΟΣ υπ’ αριθ. 2361 της 30 Μαρτ./10 Απρ. 1953 Περί κυρώσεως της υπ’ αριθ. 1235/1951 πράξεως του Υπουργικού Συμβουλίου.
+
+Άρθρον μόνον.–1.Κυρούται η υπ’ αριθ. 1235 της 17 ης Νοεμ. 1951 πράξις του Υπουργικού συμβουλίου, έχουσα ως κάτωθι: «Εγκρίνει όπως εξαιρεθώσι των διατάξεων του υπ’ αριθ. 1836/1951 Α.Νόμου «περί τροποποιήσεως και κωδικοποιήσεως της Νομοθεσίας» περί προστασίας απολυομένων κλπ. οι οδηγοί αυτοκινήτων οι προσλαμβανόμενοι εκάστοτε προς εξυπηρέτησιν των αυτοκινήτων των κ.κ. Υπουργών προσωπικώς. Εκδόσαν προς τούτο την υπ’ αριθ. 1235 παρούσαν πράξιν του, κυρωθησομένην δια νόμου μερίμνη του Υφυπουργού παρά Προεδρία Κυβερνήσεως». 2.Η ισχύς του παρόντος άρχεται από της δημοσιεύσεώς του εις την εφημερίδα της Κυβερνήσεως.
