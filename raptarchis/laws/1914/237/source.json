@@ -1,0 +1,25 @@
+{
+  "act": "ν. 237/1914",
+  "year": 1914,
+  "number": 237,
+  "title": "Περί εκδικάσεως των επ’ αυτοφώρω πταισμάτων και των δι’ εκθέσεως δημοσίας αρχής βεβαιουμένων. Ο νόμος ούτος, ως και οι: α)Ν.Δ. 27/30 Δεκ. 1922 περί εκδικάσεως των επ’ αυτοφώρω πλημμελημάτων κλοπής ή υπεξαιρέσεως των διαπραττομένων εντός πλοίων ή εις λιμένας κλπ. β)Ν.Δ. της 22/28 Νοεμ. 1923 περί αμέσ",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 6172,
+      "volume_label": 42
+    }
+  ],
+  "enacted_header": "της 13 Μαρτ./15 Απρ. 1914",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 120,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
