@@ -1,0 +1,7 @@
+# ν. 1676/1951: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+18. ΝΟΜΟΣ υπ’ αριθ. 1676 της 16/20 Φεβρ. 1951 Περί τροποποιήσεως του άρθρου μόνου του από 9.3.1948 ΜΔ΄ Ψηφίσματος.
+
+Άρθρον μόνον.-1.Από της ισχύος του παρόντος Νόμου επί των συμφώνως τω άρθρω Μόνω του ΜΔ΄/1948 Ψηφίσματος «περί καθορισμού των εφαρμοστέων διατάξεων του Στρατ. Ποινικού Κώδικος κατά την διάρκειαν του Ι΄ Ψηφίσματος «διωκομένων Στρατιωτικών εγκλημάτων, δύναται αναλόγως της βαρύτητος της πράξεως και της προσωπικότητος του κατηγορουμένου, να επιβάλλωνται και αι δια τον καιρόν της Ειρήνης προβλεπόμεναι υπό του Στρατιωτικού Ποινικού Κώδικος δια ταύτα ηπιώτεραι ποιναί. 2.Η ισχύς του παρόντος Νόμου άρχεται από της δημοσιεύσεώς του εις την Εφημερίδα της Κυβερνήσεως.
