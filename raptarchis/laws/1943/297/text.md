@@ -1,0 +1,7 @@
+# ν. 297/1943: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+12. ΝΟΜΟΣ υπ’ αριθ. 297 της 1/2 Ιουλ. 1943 (ΦΕΚ Α΄ 193) Περί αναθέσεως της αποκλειστικής αστυνομεύσεως του Λιμένος Πειραιώς εις τον Κεντρικόν Λιμενάρχην Πειραιώς. Εκυρώθη δια της υπ’ αριθ. 308/1946 πράξ. Υπ. Συμβουλίου.
+
+Άρθρον μόνον.-Το δικαίωμα της εν τω Λιμένι Πειραιώς ρυθμίσεως της τάξεως, κινήσεως, αγκυροβολίας και παραβολής των πλοίων και πλωτών εν γένει ναυπηγημάτων ως και η πάσης φύσεως αστυνόμευσις και ασφάλεια επί τε της θαλασσίας και της χερσαίας ζώνης της υπαγομένης εις την δικαιοδοσίαν του Κεντρικού Λιμεναρχείου Πειραιώς και των εις τον Ο.Λ.Π. υπαγομένων χώρων ανήκει εις την αποκλειστικήν αρμοδιότητα του Κεντρικού Λιμενάρχου Πειραιώς, καταργουμένης πάσης αντικειμένης σχετικής διατάξεως.
