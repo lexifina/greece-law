@@ -1,0 +1,25 @@
+{
+  "act": "ν. 1844/1920",
+  "year": 1920,
+  "number": 1844,
+  "title": "Περί Ανωτέρας Γεωπονικής Σχολής. Ο Νόμος ούτος ως και οι: α)Νόμ. 3812 της 19/27 Ιαν. 1929 περί κυρώσεως του από 13 Νοεμ. 1927 Ν.Δ/τος «περί κυρώσεως του Ν.Δ. 2 Ιουλ. 1926» περί συστάσεως ειδικού ταμείου Ανωτέρας Γεωπονικής Σχολής», β)Νόμ. 3894 της 11/16 Φεβρ. 1929 περί κυρώσεως του Ν.Δ. της 13 Νοεμ.",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "test",
+      "row": 4719,
+      "volume_label": 1
+    }
+  ],
+  "enacted_header": "της 14/22 Ιαν. 1920",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 142,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
