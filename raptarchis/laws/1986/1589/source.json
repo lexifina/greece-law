@@ -1,0 +1,25 @@
+{
+  "act": "ν. 1589/1986",
+  "year": 1986,
+  "number": 1589,
+  "title": "Κύρωση της από 21Δεκ.1985 Π.Ν.Π. του Προέδρου της Δημοκρατίας «Συμπλήρωση της από 18.10.85 Π.Ν.Π. - Μέτρα Προστασίας της Εθνικής Οικονομίας. Άρθρο πρώτο.-(Κυρώνεται η Π.Ν.Π. 21-12-1985 με την οποία προστέθηκε εδάφιο στο τέλος της παρ.3 της από 18.10.1985 Π.Ν.Π. ανώτ.αριθ.154). Άρθρο δεύτερο.-Ο Υπουρ",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 1522,
+      "volume_label": 28
+    }
+  ],
+  "enacted_header": "της 16/18 Απρ.1986 (ΦΕΚ Α΄45)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 137,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
