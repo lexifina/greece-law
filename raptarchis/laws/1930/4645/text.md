@@ -1,0 +1,7 @@
+# ν. 4645/1930: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+3. ΝΟΜΟΣ 4645 της 3/12 Μαΐου 1930 Περί ενοποιήσεως ή καταργήσεως των διαφόρων ειδικών Ταμείων παρά τοις πολιτικοίς υπουργείοις.
+
+Άρθρον μόνον.-Επιτρέπεται εις την Κυβέρνησιν δια Π.Δ/των, εκδιδομένων μετά προηγουμένην απόφασιν του Υπουργικού Συμβουλίου, να τροποποιή, να ενοποιή ή και να καταργή τα παρά τοις Υπουργείοις λειτουργούντα ειδικά Ταμεία. Δια των Προεδρικών τούτων Δ/των δύναται η Κυβέρνησις να υπαγάγη εις τον Γενικόν Προϋπολογισμόν του Κράτους τα έσοδα και αποθεματικά των ειδικών Ταμείων και ειδικών Λ/σμών, αναγραφομένων εις τον Προϋπολογισμόν των απαραιτήτων εξόδων δια την εκτέλεσιν των υπό των Ταμείων επιδιωκομένων σκοπών. Εξεδόθη το κατωτέρω Β.Δ. 23/26 Νοεμ. 1931.
