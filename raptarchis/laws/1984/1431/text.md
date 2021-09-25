@@ -1,0 +1,7 @@
+# ν. 1431/1984: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+25. ΝΟΜΟΣ υπ’ αριθ. 1431 της 12/16 Απρ. 1984 (ΦΕΚ Α΄ 46) Ρύθμιση θεμάτων φορέων κοινωνικής πρόνοιας-παιδικής προστασίας και άλλες διατάξεις. ΠΙΚΠΑ
+
+Άρθρ.10.-1.Οι υπάρχουσες θέσεις του κλάδου ΑΡ νηπιαγωγών του ΠΙΚΠΑ αναδιαρθρώνονται κατά βαθμούς ως εξής: 3 θέσεις με βαθμό 3ο-2ο. 48 θέσεις με βαθμό 5ο-4ο. 81 θέσεις με βαθμό 8ο-6ο. 2.Οι υπάρχουσες θέσεις του κλάδου ΑΡ βρεφοκόμων του ΠΙΚΠΑ αναδιαρθρώνονται κατά βαθμούς ως εξής: 2 θέσεις με βαθμό 3ο-2ο. 10 θέσεις με βαθμό 5ο-4ο. 45 θέσεις με βαθμό 8ο-6ο. 3.Στα ειδικά τυπικά προσόντα διορισμού στον εισαγωγικό βαθμό του ειδικού κλάδου ΑΡ νηπιαγωγών του ΠΙΚΠΑ, που προβλέπονται στο άρθρ. 2 παρ. 2 του Β.Δ. 538/1971 (ΦΕΚ 159 Α΄), προστίθεται το εξής: «η ανώτερης σχολής νηπιοβρεφοκόμων του Κέντρου Βρεφών «Η ΜΗΤΕΡΑ». Για τις λοιπές διατάξεις βλέπε ανωτ. σελ.36,85.
