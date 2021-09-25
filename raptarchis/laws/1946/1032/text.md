@@ -1,0 +1,7 @@
+# ν. 1032/1946: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+7. ΝΟΜΟΣ υπ’ αριθ. 1032 της 28 Φεβρ./2 Μαρτ. 1946 Περί ατελούς εισαγωγής των προς βοήθειαν αποστελλομένων ειδών εκ της αλλοδαπής και ρυθμίσεως τελωνειακών τινων ζητημάτων.
+
+Άρθρον 8 3.Τα υπό του άρθρ. 7 του από 27 Αυγ. 1932 Δ/τος «περί ωρών εργασίας των Τελωνειακών υπαλλήλων κλπ.», ως τούτο αντεκατεστάθη και συνεπληρώθη δια των από 12 Δεκ. 1932 και 9 Αυγ. 1933 Δ/των, καθοριζόμενα δικαιώματα εκτελέσεως Τελωνειακών εργασιών δύνανται ν’ αναπροσαρμόζωνται συμφώνως προς τας εκάστοτε κρατούσας οικονομικάς συνθήκας, δι’ αποφάσεως του Υπουργού των Οικονομικών δημοσιευομένης δια της Εφημερίδος της Κυβερνήσεως. 4.Των δικαιωμάτων εκτελέσεως τελωνειακών εργασιών δικαιούται και το μόνιμον υπηρετικόν προσωπικόν της Τελωνειακής Υπηρεσίας Σελ. 137 - 204 Δικαιώματα Τελωνειακών Εργασιών 30.Α.π.5-7
