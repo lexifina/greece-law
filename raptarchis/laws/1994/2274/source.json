@@ -1,0 +1,25 @@
+{
+  "act": "ν. 2274/1994",
+  "year": 1994,
+  "number": 2274,
+  "title": "Για την «Κύρωση της από 18 Οκτ. 1994 Τροποποιητικής Σύμβασης και των παραρτημάτων 1, 2 και 3 αυτής μεταξύ της ΑΤΤΙΚΟ ΜΕΤΡΟ Α.Ε., αφ’ ενός και της Κοινοπραξίας «Ολυμπιακό Μετρό» αφ’ ετέρου για το έργο «Υπόγειος Σιδηρόδρομος Πρωτεύουσας» (ΜΕΤΡΟ ΑΘΗΝΑΣ), Γραμμή 2 Σεπόλια-Δάφνη, Γραμμή 3 ΚεραμεικόςΥ.Ε.Θ",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 27490,
+      "volume_label": 24
+    }
+  ],
+  "enacted_header": "της 29/29 Δεκ. 1994 (ΦΕΚ Α΄ 237)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 6484,
+    "known_ratio": 0.9961
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
