@@ -1,0 +1,7 @@
+# ν. 5843/1933: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+7. ΝΟΜΟΣ 5843 της 2/13 Οκτ. 1933 Περί καταργήσεως δασμολογικών τινών απαλλαγών και περί προκαταβολής των δασμών.
+
+Άρθρ.1.-Από της 1ης Οκτ. 1933 καταργούνται αι κάτωθι απαλλαγαί από της πληρωμής τελωνειακού και δημοτικού δασμού και λοιπών παρομαρτούντων φόρων και τελών. Σελ. 406 1.Αι χάριν ιδρύσεως ή επεκτάσεως εργοστασίων χορηγούμεναι δυνάμει του Νόμ. 4151 της 3 Ιουν. 1929 και του προς εκτέλεσιν αυτού εκδοθέντος Δ/τος της 19/23 Μαρτ. 1932. 2.Αι δυνάμει της παρ. 2 του άρθρ. 17 του Νόμ. 5211 της 28 Ιουλ. 1931 "περί ιδρύσεως ινστιτούτου βάμβακος" χάριν των κλωστοϋφαντουργείων βάμβακος. 3.Αι δυνάμει του Νόμ. 4377 της 16 Αυγ. 1929 και του Δ. της 16/22 Ιαν. 1930 χάριν ιδρύσεως ξενοδοχείων, πλην των ιδρυομένων εις αρχαιολογικούς χώρους κειμένους εις ακτίνα πόλεων εχουσών πληθυσμόν κάτω των 5.000 κατοίκων.
