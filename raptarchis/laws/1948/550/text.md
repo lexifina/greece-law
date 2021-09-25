@@ -1,0 +1,7 @@
+# ν. 550/1948: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+13. ΝΟΜΟΣ υπ’ αριθ. 550 της 21/23 Φεβρ. 1948 Περί κρατήσεων εκ των αποδοχών, συντάξεων, μερισμάτων και βοηθημάτων των μονίμων αξ/κών και υπαξ/κών του Στρατού Ξηράς, Θαλάσσης και Αέρος ως και της Χωροφυλακής και του Λιμενικού Σώματος, προς εξυπηρέτησιν οικοδομικών δανείων».
+
+Άρθρον μόνον.-1.Αι διατάξεις του Ν. 6449/35 «περί τροποποιήσεως του εδαφίου 2 του άρθρ. 3 του Ν. 4202/29 «περί ευθηνών οικιών των Δημοσίων Υπαλλήλων» (Φ.Ε.Κ. 14 Α΄ 1935) εφαρμόζονται αντιστοίχως και εις τους μονίμους ενεργούς και συνταξιούχους Αξ/κούς και Υπαξ/κούς του Στρατού Ξηράς, Θαλάσσης και Αέρος, ως και εις τους της Χωροφυλακής και του Λιμενικού Σώματος. 2.Πάσα διάταξις γενική ή ειδική αντικειμένη εις τον παρόντα Νόμον καταργείται. 3.Η ισχύς του παρόντος άρχεται από της δημοσιεύσεώς του εις την Εφημερίδα της Κυβερνήσεως.
