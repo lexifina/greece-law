@@ -1,0 +1,25 @@
+{
+  "act": "ν. 1667/1986",
+  "year": 1986,
+  "number": 1667,
+  "title": "Αστικοί συνεταιρισμοί και άλλες διατάξεις Με την παρ.4 άρθρ.16 Νόμ.2601/14-15 Απρ.1998 (ΦΕΚ Α΄81), τόμ.13 σελ.86,417, ορίστηκε ότι: Οι διατάξεις των άρθρ.6-16 του νόμ.1676/1986 (ΦΕΚ 204 Α΄),τόμ.28Α σελ.358,729, όπως ισχύουν, εφαρμόζονται ανάλογα και για τα πιστωτικά ιδρύματα που λειτουργούν με τη μο",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 6874,
+      "volume_label": 16
+    }
+  ],
+  "enacted_header": "της 5/6 Δεκ. 1986 (ΦΕΚ Α΄ 196)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 5703,
+    "known_ratio": 0.9989
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
