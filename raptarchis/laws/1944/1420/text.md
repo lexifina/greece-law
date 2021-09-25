@@ -1,0 +1,7 @@
+# ν. 1420/1944: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+16. ΝΟΜΟΣ υπ’ αριθ. 1420 της 25 Φεβρ./16 Μαΐου 1944 Περί απαλλαγής των Συναυλιών της Κρατικής Ορχήστρας Αθηνών του Φόρου Δημοσίων Θεαμάτων και περί χορηγήσεως μουσικού επιδόματος εις τους Μουσικούς της Κρατικής Ορχήστρας.
+
+Άρθρον μόνον.-1.Από της δημοσιεύσεως του παρόντος Νόμου, αι υπό της Κρατικής Ορχήστρας Αθηνών διδόμεναι Συναυλίαι απαλλάσσονται της καταβολής του φόρου των δημοσίων θεαμάτων. 2.Εις το καλλιτεχνικόν προσωπικόν της Κρατικής Ορχήστρας Αθηνών παρέχεται μηνιαίον μουσικόν επίδομα ίσον προς 10% επί των καταβαλλομένων εκάστοτε μηνιαίων συνολικών αποδοχών. Η ισχύς του παρόντος Νόμου άρχεται από της δημοσιεύσεως αυτού εις την Εφημερίδα της Κυβερνήσεως. Εκυρώθη εξ υπαρχής δια των υπ’ αριθ. 293 και 299/1946 πράξεων Υπουργ. Συμβουλίου.
