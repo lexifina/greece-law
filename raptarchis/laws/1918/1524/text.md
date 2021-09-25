@@ -1,0 +1,7 @@
+# ν. 1524/1918: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+11. ΝΟΜΟΣ 1524 της 17/25 Σεπτ. 1918 Περί αναγνωρίσεως ως ελλήνων υπηκόων των εγγεγραμμένων εν τοις μητρώοις των εν Τουρκία και Αιγύπτω προξενικών Αρχών και αναγνωριζομένων ως τοιούτων παρά των εγχωρίων αρχών.
+
+Άρθρον μόνον Οι εν τοις μητρώοις των εν Τουρκία και Αιγύπτω προξενικών Αρχών εγγεγραμμένοι ως πολίται Έλληνες και ανεγνωρισμένοι ως τοιούτοι υπό των εγχωρίων Αρχών αναγνωρίζονται και εν τω Ελληνικώ Βασιλείω, αυτοί και οι κατιόντες αυτών, ως πολίται έλληνες, ανεξαρτήτως της εγγραφής ή μη αυτών εν τοις μητρώοις των αρρένων και δημοτολογίοις του Κράτους. Το παρόν νομοθετικόν διάταγμα, ούτινος ή ισχύς άρχεται από της δημοσιεύσεως αυτού, ανακοινωθήσεται εις την Βουλήν.
