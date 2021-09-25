@@ -1,0 +1,7 @@
+# ν. 1797/1988: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+98. ΝΟΜΟΣ υπ’ αριθ. 1797 της 27 Ιουλ./4 Αυγ. 1988 (ΦΕΚ Α΄ 164) Προμήθειες του δημόσιου τομέα και ρυθμίσεις συναφών θεματών.
+
+Άρθρ.18.-1.(Προστίθεται δεύτερο εδάφιο στη παρ. 1 αρθρ. 3 Ν.Δ. 3757/1957, τόμ. 12, σελ. 108,53). 2.(Αντικαθίσταται το δεύτερο εδάφιο της παρ. 2 άρθρ. 26 Νόμ. 2190/1920 (τόμ. 12, σελ. 8), όπως η παρ. 2 άνω άρθρου είχε αντικατασταθεί από το άρθρ. 2 Νόμ. 1044/1980, ΦΕΚ Α΄ 91 (τόμ. 12, σελ. 108,53) και το άρθρ. 25 Π.Δ. 409/1986 (ΦΕΚ Α΄ 191). 3.Η ισχύς του άρθρου αυτού αρχίζει από τη δημοσίευση του νόμου στην Εφημερίδα της Κυβερνήσεως. Καταργήθηκε, εκτός από το ανωτέρω άρθρ. 18, από το εδάφ. θ΄ της παρ. 2 άρθρ. 10 Νόμ. 2286/1995 (ΦΕΚ Α΄ 19), κατωτ. αριθ. 127. Σελ. 258,654(β) Τεύχος 1240-Σελ. 66 25.Δ.α.96-98 Υπηρεσία Κρατικών Προμηθειών.
