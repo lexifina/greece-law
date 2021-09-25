@@ -1,0 +1,7 @@
+# ν. 893/1943: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+26. ΝΟΜΟΣ υπ' αριθ. 893 της 28/31 Οκτ. 1943 Περί παροχής επιδόματος εις τους εν ειρήνη παθόντας εκ φυματιώσεως συνταξιούχους αρχιφύλακας και αστυφύλακας.
+
+Άρθρον μόνον.-Αι διατάξεις του υπ' αριθ. 335 Νόμου "περί παροχής επιδόματος εις τους εν ειρήνη παθόντας εκ φυματιώσεως οπλίτας" εφαρμόζονται και δια τους εν καιρώ ειρήνης παθόντας εκ φυματιώσεως συνταξιούχους αρχιφύλακας και αστυφύλακας, οίτινες εφ' όσον συντρέχουσιν αι δια του ως άνω Νόμου καθοριζόμεναι παθήσεις και όρια αναπηρίας, δικαιούνται του δι' αυτού καθοριζομένου ειδικού επιδόματος, αφ' ης ημερομηνίας και οι οπλίται του Στρατού Ξηράς, Θαλάσσης, Αέρος και Χωροφυλακής. Η ισχύς του παρόντος συντακτικού χαρακτήρος, άρχεται από της δημοσιεύσεώς του εις την Εφημερίδα της Κυβερνήσεως. Βλ. τον Νόμ. 335/1943, ανωτ. σελ. 223.
