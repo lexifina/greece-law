@@ -1,0 +1,25 @@
+{
+  "act": "ν. 632/1977",
+  "year": 1977,
+  "number": 632,
+  "title": "Περί κυρώσεως της από 10.3.77 πράξεως του Προέδρου της Δημοκρατίας «περί λήψεως μέτρων προς επιτάχυνσιν των φορτοεκφορτώσεων και αποσυμφόρησιν του λιμένος Πειραιώς». Άρθρον πρώτον.-Κυρούται και ισχύει αφ’ ης εδημοσιεύθη εις την Εφημερίδα της Κυβερνήσεως (ΦΕΚ 79/14.3.77 τ.Α΄) η νομοθετικού περιεχομέν",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "validation",
+      "row": 5489,
+      "volume_label": 31
+    }
+  ],
+  "enacted_header": "της 22/30 Ιουν. 1977 (ΦΕΚ Α΄ 186)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 90,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
