@@ -1,0 +1,25 @@
+{
+  "act": "ν. 43/1975",
+  "year": 1975,
+  "number": 43,
+  "title": "(Διορθ. Ημαρτ. εν ΦΕΚ Α΄ 113 της 12 Ιουν. 1975)  Περί ιδρύσεως Εθνικής Βιομηχανίας Αεροπορικού Υλικού. Σύμφωνα με την παρ. 1 άρθρ. 44 Νόμ. 1947/1991 (ΦΕΚ Α΄ 70), τόμ. 36 σελ. 74,408, όπου στις διατάξεις του Νόμ. 43/1975 γίνεται μνεία για Υπουργούς Συντονισμού και Προγραμματισμού ή Εθνικής Αμύνης, πο",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "test",
+      "row": 1807,
+      "volume_label": 9
+    }
+  ],
+  "enacted_header": "της 8/16 Μαΐου 1975 (ΦΕΚ Α΄ 93)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 2848,
+    "known_ratio": 0.9975
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
