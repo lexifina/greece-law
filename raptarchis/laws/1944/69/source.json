@@ -1,0 +1,25 @@
+{
+  "act": "ν. 69/1944",
+  "year": 1944,
+  "number": 69,
+  "title": "Περί ονομασίας των μαθητών της Στρατ. Σχολής Ευελπίδων εις Ανθυπολοχαγούς και Ανθυπασπιστάς. Προσωρινής ισχύος, ως και οι: α)Α.Ν. 663 της 13/15 Νοεμ. 1945 (ΦΕΚ Α΄ 280) (αναδημ. ΦΕΚ Α΄ 287/29 Νοεμ. 1945) περί οριστικής κατατάξεως εις το Στράτευμα μαθητών της Στρατ. Σχολής Ευελπίδων Ιης και ΙΙας τάξεω",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 279,
+      "volume_label": 26
+    }
+  ],
+  "enacted_header": "της 21/21 Δεκ. 1944 (ΦΕΚ Α΄ 35)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 82,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
