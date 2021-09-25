@@ -1,0 +1,7 @@
+# ν. 3575/1928: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+10. ΝΟΜΟΣ 3575 της 21 Ιουν./22 Σεπτ. 1928 Περί κυρώσεως συμβάσεως εμπορίου και ναυτιλίας μετά του βασιλείου Σερβών - Κροατών Σλοβένων.
+
+Άρθρ.22.-Η εθνικότης των πλοίων θα αναγνωρίζηται παρ’ αμφοτέρων των Μερών, επί τη βάσει των επί τούτω εκδιδομένων παρά των αρμοδίων Αρχών εκατέρου των Κρατών εγγράφων, συμφώνως προς τους νόμους και Κανονισμούς εκάστης χώρας. Εξαιρέσει της δικαστικής εκποιήσεως, τα πλοία του ενός των Υψηλών συμβαλλομένων Μερών δεν θα δύνανται να αποκτήσωσι την εθνικότητα του άλλου άνευ δηλώσεως περί απαλλαγής της σημαίας, εκδιδομένης υπό των Αρχών του Κράτους εις το οποίον υπάγονται. Τα πιστοποιητικά χωρητικότητος, εκδιδόμενα υφ’ ενός των Υψηλών συμβαλλομένων Μερών, θα αναγνωρίζωνται υπό του ετέρου Μέρους και τα οικεία πλοία δεν θα υποβάλλωνται δια την πληρωμήν των δικαιωμάτων εις ουδεμίαν νέαν καταμέτρησιν.
