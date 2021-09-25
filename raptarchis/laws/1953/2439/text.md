@@ -1,0 +1,7 @@
+# ν. 2439/1953: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+3. ΝΟΜΟΣ υπ’ αριθ. 2439 της 18/22 Ιουν. 1953 (ΦΕΚ Α΄ 163) Περί αποδοχής της υποχρεωτικής δικαιοδοσίας του Διεθνούς Δικαστηρίου συμφώνως προς το άρθρ. 36 του καταστατικού αυτού.
+
+Άρθρον μόνον.-Παρέχεται εις τον Υπουργόν των Εξωτερικών εξουσιοδότησις δια την αποδοχήν υπό της Ελλάδος της υποχρεωτικής δικαιοδοσίας του Διεθνούς Δικαστηρίου συμφώνως τω άρθρ. 36, εδάφ. 2, του Καταστατικού του Δικαστηρίου, υπό τον όρον της αμοιβαιότητος και υπό επιφυλάξεις, ας ήθελεν ενδεχομένως κρίνει αναγκαίας το Υπουργικόν Συμβούλιον. 4. ΑΠΟΦΑΣΗ αριθ. Φ. 0546/Μ.95 της 12/25 Ιαν. 1994 (ΦΕΚ Α΄ 3) Ανακοίνωση για τη θέση σε ισχύ της Δηλώσεως της Χώρας μας για την υποχρεωτική δικαιοδοσία του Διεθνούς Δικαστηρίου. (Αντί για τη σελ. 207) Σελ. 207(α) Τεύχος 1201-Σελ. 17 522 Διεθνές Δικαστήριο 40.Β.β.3-4 523 40.Β.β.4 Διεθνές Δικαστήριο
