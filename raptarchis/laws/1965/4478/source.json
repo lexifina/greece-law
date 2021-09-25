@@ -1,0 +1,25 @@
+{
+  "act": "ν. 4478/1965",
+  "year": 1965,
+  "number": 4478,
+  "title": "Περί ιδρύσεως Ινστιτούτου Βιομηχανικών Ερευνών. Κατηργήθη δια της παρ. 1 άρθρ. 13 Ν.Δ. 332/1969. Εις εκτέλεσιν τούτου είχον εκδοθή τα: Σελ. 32,42(γ) Τεύχος 681-Σελ.98 α)Β.Δ. 581 της 29 Ιουν./12 Ιουλ. 1966 (ΦΕΚ Α΄ 136) περί αρμοδιοτήτων και λειτουργίας Γνωμοδοτικού και Διοικητικού Συμβουλίου, αρμοδιο",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 8356,
+      "volume_label": 3
+    }
+  ],
+  "enacted_header": "της 11/25 Ιουν. 1965 (ΦΕΚ Α΄ 119)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 126,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
