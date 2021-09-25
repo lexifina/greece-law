@@ -1,0 +1,7 @@
+# ν. 4900/1931: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+15. ΝΟΜΟΣ 4900 της 12/14 Μαρτ. 1931 Περί κυρώσεως συμβάσεως εγκαταστάσεως, εμπορίου, και ναυτιλίας μεταξύ Ελλάδος και Τουρκίας.
+
+Άρθρ.29.-Η εθνικότης των πλοίων θα αναγνωρίζηται εκατέρωθεν επί τη βάσει των προς τον σκοπόν τούτον υπό των αρμοδίων Αρχών των οικείων Κρατών χορηγουμένων εγγράφων και πιστοποιητικών, συμφώνως προς τους νόμους και κανονισμούς εκατέρας των χωρών. Τα πιστοποιητικά καταμετρήσεως, και λοιπά σχετικά προς καταμέτρησιν έγγραφα, εκδοθέντα υπό του ενός των Υψηλών συμβαλλομένων Μερών, συμφώνως προς το αγγλικόν σύστημα, και τα πιστοποιητικά ναυσιπλοΐας θα αναγνωρίζωνται υπό του ετέρου μέχρι της συνάψεως ειδικών μεταξύ των δύο Υψηλών συμβαλλομένων Μερών συμφωνιών.
