@@ -1,0 +1,7 @@
+# ν. 1442/1950: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+30. ΝΟΜΟΣ υπ' αριθ. 1442 της 16/23 Ιουν. 1950 Περί καθορισμού των παραβόλων των ενώπιον του Συμβουλίου Επικρατείας ασκουμένων αιτήσεων.
+
+Άρθρον μόνον.-1.Τα υπό των άρθρ. 42, 44 και 49 του Ν. 3713/1928 "περί Συμβουλίου Επικρατείας", ως ετροποποιήθη δια των άρθρων 1 Νόμ. 4210 και 10 Νόμ. 4986, προβλεπόμενα παράβολα εκ δραχ. 500, ορίζονται από της ισχύος του παρόντος εις δραχ. 40.000. Τα παράβολα ταύτα δύνανται να αυξομειώνται δι' αποφάσεως του επί της Δικαιοσύνης Υπουργού. Το παράβολον τούτο ηυξήθη εις δραχ. 100.000 δια του Νόμ. 2142/1952. 2.Η επιδίκασις δικαστικών εξόδων γίνεται και υπό του Συμβουλίου Επικρατείας, πάντοτε συμφώνως προς τας διατάξεις του Κώδικος περί Δικηγόρων. 3.Η ισχύς του παρόντος άρχεται από της δημοσιεύσεως αυτού εις την Εφημερίδα της Κυβερνήσεως.
