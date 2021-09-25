@@ -1,0 +1,7 @@
+# ν. 3653/1928: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+11. ΝΟΜΟΣ 3653 της 2/13 Οκτ. 1928 Περί κυρώσεως συμβάσεως Ελλάδος - Αλβανίας περί εμπορίου και ναυτιλίας.
+
+Άρθρ.19.-Η εθνικότης των πλοίων θα κρίνηται κατά τους νόμους του Κράτους εις ο το υπό κρίσιν πλοίον ανήκει. Τα πιστοποιητικά καταμετρήσεως και λοιπά έγγραφα σχετικά προς την χωρητικότητα, τα παρεχόμενα παρ’ ενός των Υψηλών συμβαλλομένων Μερών, θα αναγνωρίζωνται και θα επαρκώσιν εν τη χώρα του ετέρου προς καθορισμόν της χωρητικότητος των πλοίων, άνευ αναθεωρήσεως της καταμετρήσεώς των. Εξαιρουμένης της περιπτώσεως δικαστικής εκποιήσεως, τα πλοία ή πλοιάρια πάσης φύσεως ενός των συμβαλλομένων Μερών δεν θα δύνανται να μεταβάλλουν εθνικότητα εν τη χώρα του ετέρου άνευ δηλώσεως περί αποβολής της σημαίας, συνεπαγομένης ειδικήν έγκρισιν της Κυβερνήσεως του Κράτους από του οποίου εξαρτώνται.
