@@ -1,0 +1,7 @@
+# ν. 4066/1960: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+41. ΝΟΜΟΣ υπ’ αριθ. 4066 της 25 Ιουν./2 Ιουλ. 1960 (ΦΕΚ Α΄ 93) Περί παρατάσεως της προθεσμίας ενάρξεως της ισχύος διατάξεών τινων του Υπαλληλικού Κώδικος δια το προσωπικόν των Σ.Ε.Κ.
+
+Άρθρον μόνον.-Αντί των εις τας παρ. 1 και 3 εδάφ. β΄ του άρθρ. 8 του νόμ. 3240/55 ημερομηνιών, αίτινες δια του άρθρ. 9 του Ν.Δ. 3741/57 μετετέθησαν εις την 31ην Δεκ. 1958 και 1ην Ιαν. 1959 τοιαύτας, ορίζονται αντιστοίχως αι 31η Δεκ. 1960 και 1η Ιαν. 1961, καθ’ ας λογίζονται λήγουσαι το πρώτον αι σχετικαί προθεσμίαι. Αι ως άνω προθεσμίαι δύνανται να παραταθούν επί εν εισέτι έτος δια κοινής αποφάσεως των Υπουργών Συντονισμού, Οικονομικών και Συγκοινωνιών και Δημ. Έργων. Βλ. και Νομ. 3240/1955 κατωτ. σελ. 144. (Αντί της σελ. 124,07(β) Σελ. 124,07(γ) Τεύχος 501-Σελ. 5 Σιδηρόδρομοι Ελληνικού Κράτους 21.Γ.α.39-41
