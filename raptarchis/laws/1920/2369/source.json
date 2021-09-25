@@ -1,0 +1,25 @@
+{
+  "act": "ν. 2369/1920",
+  "year": 1920,
+  "number": 2369,
+  "title": "Περί συστάσεως Ειδικού Ταμείου Ορεστιάδος. Σχετικά και τα: α)Νόμ. 3751 της 5/12 Ιαν. 1929 (ΦΕΚ Α΄ 7) περί κυρώσεως του από 11 Νοεμ. 1927 Ν.Δ/τος «περί κυρώσεως του από 30 Σεπτ. 1925 Ν.Δ/τος περί προσθήκης διατάξεών τινων εις τον Νόμ. 2369». (τροποποιηθείς δια του Νόμ. 3925/1929, κατωτ. αριθ. 3). β)Α",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "test",
+      "row": 811,
+      "volume_label": 17
+    }
+  ],
+  "enacted_header": "της 2 Ιουν./3 Ιουλ. 1920 (ΦΕΚ Α΄ 148)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 87,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
