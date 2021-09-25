@@ -1,0 +1,7 @@
+# ν. 6028/1934: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+11. ΝΟΜΟΣ 6028 της 5/6 Φεβρ. 1934 Περί τροποποιήσεως των Νόμων περί Α.Σ.Ο.
+
+Άρθρον 8. 1.Δι’ αποφάσεως των επί των Οικονομικών, της Γεωργίας και Εθνικής Οικονομίας Υπουργών, μετά γνωμοδότησιν του Διοικητικού Συμβουλίου του Οργανισμού δύναται να επιβάλληται καθ’ έκαστον σταφιδικόν έτος χρηματική εισφορά επί της εξαγομένης εις το Εξωτερικόν σταφίδος. 2.Η ούτω επθβαλλομένη εισφορά καταβάλλεται υπό του εξαγωγέως εις την διαχειρίστριαν των χρηματικών κεφαλαίων του Οργανισμού Τράπεζαν επί αποιδείξει κατατιθεμένη εις το Τελωνείον εξαγωγής ομού μετά της σχετικής διασαφήσεως ήτις είναι απαράδεκτος άνευ της αποδείξεως ταύτης. Αι λοιπαί διατάξεις παραταθήσονται εν τόμω 16.
