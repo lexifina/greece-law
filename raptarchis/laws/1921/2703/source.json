@@ -1,0 +1,25 @@
+{
+  "act": "ν. 2703/1921",
+  "year": 1921,
+  "number": 2703,
+  "title": "Περί κυρώσεως του Οργανισμού του Διαρκούς Δικαστηρίου Διεθνούς Δικαιοσύνης. Σχετικοί και οι: α)Νόμ.3641 της 19 Ιουλ./6 Αυγ.1928 «περί αποδοχής υπό όρους παρά της Ελλάδος της ρήτρας του 36 άρθρου του οργανισμού του Δ.Δ.Δ.Δ. της Χάγης περί υποχρεωτικής διαιτησίας». β)Νόμ.4850 της 27 Ιουλ./19 Αυγ.1930",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "train",
+      "row": 11331,
+      "volume_label": 34
+    }
+  ],
+  "enacted_header": "της 13/26 Αυγ.1921 (ΦΕΚ Α΄ 154)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 143,
+    "known_ratio": 0.993
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
