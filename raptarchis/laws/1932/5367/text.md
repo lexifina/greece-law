@@ -1,0 +1,5 @@
+# ν. 5367/1932: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+4. ΝΟΜΟΣ 5367 της 2/18 Απρ. 1932 Περί εκτελέσεως των δημοσίων έργων. Τροποποιηθείς δια των: α)Α.Ν. 160 της 24/29 Σεπτ. 1936 (ΦΕΚ Α΄ 426) β)Α.Ν. 1966 της 7/13 Σεπτ. 1939 (ΦΕΚ Α΄ 385) γ)Ν.Δ. 1055 της 8/10 Σεπτ. 1949 (ΦΕΚ Α΄ 203) δ)Ν.Δ. 271 της 25/28 Αυγ. 1969 (ΦΕΚ Α΄ 171) ε)Άρθρ. 61 Εισαγ. Νόμου Κώδ. Πολιτ. Δικον. (Β.Δ 657/1971). Κατηργήθη μετ’ αυτών δια του άρθρ. 22 Ν.Δ. 1266/1972 (κατωτ. αριθ. 27).
