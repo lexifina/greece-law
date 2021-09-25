@@ -1,0 +1,7 @@
+# ν. 6211/1934: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+7. ΝΟΜΟΣ 6211 της 28/30 Ιουλ. 1934 Περί περιορισμού οργανικών θέσεων πλοιάρχων δικαστικών συμβούλων πολεμικού ναυτικού.
+
+Άρθρον μόνον Αι οργανικαί θέσεις (αριθμοί ) εις τον βαθμόν πλοιάρχου δικαστικού συμβούλου Π.Ν. περιορίζονται εις μίαν. Οι επί πλέον των ανωτέρω οργανικών θέσεων υπηρετούντες διατηρούνται μέχρις εξαντλήσεως, καταλαμβάνοντες οργανικήν θέσιν του αμέσως κατωτέρου βαθμού. Σελ. 230(α) Η ισχύς του παρόντος άρχεται από της δημοσιεύσεως εις την Εφημερίδα της Κυβερνήσεως. Αι οργανικαί θέσεις των δικ. συμβούλων είχον ορισθή υπό του άρθρ. 1 του ν. 5600π. καθορισμού του αριθμού και διαρρυθμίσεως των οργανικών θέσεων των αξιωματικών του Π.Ν. (τ.37) ως εξής: Πλοίαρχοι 2(ήδη 1), αντιπλοίαρχοι 2, πλωτάρχαι 2, υποπλοίαρχος 1.
