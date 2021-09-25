@@ -1,0 +1,7 @@
+# ν. 5796/1933: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+4. ΝΟΜΟΣ 5796 της 22/29 Σεπτ. 1933 (ΦΕΚ Α΄ 284) Περί καθορισμού ποσοστού αμοιβής επί εισπράξεων οφειλών ιματισμού προς το Ταμείον Εθνικού Στόλου.
+
+Άρθρον μόνον.–Εκ των παρά των Δημοσίων Ταμείων εισπραττομένων υπέρ του Ταμείου του Εθνικού Στόλου χρηματικών ποσών εξ οφειλών ιματισμού, χορηγηθέντος υπό της Ναυτικής υπηρεσίας καθ’ οιανδήποτε χρονικήν περίοδον, αποδίδεται εκ του Ταμείου Εθνικού Στόλου ποσοστόν ίσον προς 5% διανεμόμενον κατά τας διατάξεις του άρθρ. 4 του Νόμ. 4953 της 20 Απρ. 1931. Αι οφειλαί ιματισμού των απολυθέντων και απολυομένων ανδρών Π.Ν. από της δημοσιεύσεως του παρόντος Νόμου εισπράττονται τμηματικώς εις εκατονταδράχμους μηναίας δόσεις. Σελ. 37 Ταμείο Εθνικού Στόλου 37.Β.β.3-4
