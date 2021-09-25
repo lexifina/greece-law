@@ -1,0 +1,7 @@
+# ν. 4783/1930: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+4. ΝΟΜΟΣ 4783 της 14/16 Ιουν. 1930 Περί διπλασιασμού του χορηγηθέντος δια του Νόμ. 4286 προσωρινού επιδόματος εις τους πολιτικούς και στρατιωτικούς συνταξιούχους και τας οικογενείας αυτών.
+
+Άρθρ.3.-Εις τας επιζώσας εγγονάς των δημογερόντων Ύδρας κατά την έναρξιν της Ελληνικής Επαναστάσεως χορηγείται ισοβία σύνταξις εκ δραχμών τριών χιλιάδων μηνιαίως, εφ’ όσον οι δημογέροντες πάπποι των εχορήγησον προς συντήρησιν του Στόλου της Επαναστάσεως άνω των 300 χιλιάδων δραχμών. Εξαιρούνται όσοι λαμβάνουσι προσωπικάς συντάξεις δυνάμει προηγουμένων νόμων. Η δια του παρόντος χορηγουμένη σύνταξις δεν δύνανται να καταργήση άλλην σύνταξιν χορηγουμένην δυνάμει γενικών συνταξιοδοτικών νόμων. Σελ. 249
