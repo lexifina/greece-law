@@ -1,0 +1,25 @@
+{
+  "act": "ν. 3031/1922",
+  "year": 1922,
+  "number": 3031,
+  "title": "Περί κυρώσεως της από 8/21 Ιουν.1920 Διεθνούς Συμβάσεως προς ίδρυσιν εν Παρισίοις Διεθνούς Ινστιτούτου του Ψύχους. (Ανακοίνωσις περί καταθέσεως της επικυρώσεως εδημοσιεύθη εις ΦΕΚ Α΄ 350 της 27 Σεπτ.1938). Ετροποποιήθη υπό του : α) Α.Ν. 1630 της 18/22 Φεβρ.1939 (ΦΕΚ Α΄ 66) περί κυρώσεως της εν Παρισ",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "test",
+      "row": 1063,
+      "volume_label": 34
+    }
+  ],
+  "enacted_header": "της 10 Αυγ./12 Οκτ.1922",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 98,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
