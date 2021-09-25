@@ -1,0 +1,7 @@
+# ν. 6453/1935: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+7. ΝΟΜΟΣ 6453 της 15/22 Ιαν. 1935 (Φεκ Α΄ 21) Περί διαιτησίας εν ταις συμφωνίαις προς ναυπήγησιν Πολ. Πλοίων.
+
+Άρθρον μόνον.-Επιτρέπεται, όπως εις συμβάσεις, συναπτομένας μεταξύ της ελληνικής Κυβερνήσεως και εργοστασίων ή καταστημάτων, αναλαμβανόντων επί ωρισμένοις όροις την ναυπήγησιν πολεμικών πλοίων εν τη αλλοδαπή ή ημεδαπή, αναγράφηται ο όρος περί υποβολής εις διαιτησίαν πάσης επί της ακριβούς εφαρμογής των όρων συμφωνιών προερχομένης διαφωνίας, δικαιουμένου του Υπουργού των Ναυτικών, δικαιουμένου του Υπουργού των Ναυτικών, κατόπιν εξουσιοδοτήσεως του Υπουργικού Συμβουλίου, να διορίζη ένα ή πλείονας διαιτητάς εκ μέρους του Δημοσίου, έναντι ισαρίθμων του αντισυμβαλλομένου, ως και να προέρχηται εις συμφωνίαν περί διορισμού επιδιαιτητού εν περιπτώσει διαφωνίας των διαιτητών.
