@@ -1,0 +1,7 @@
+# ν. 1225/1944: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+5. ΝΟΜΟΣ υπ’ αριθ. 1225 της 25 Ιαν./26 Φεβρ. 1944 Περί τροποποιήσεως του Α.Ν. 2432 (1940) περί καθορισμού ορίου ηλικίας επί των υπαλλήλων εταιρειών διαχειριζομένων δημόσια συμφέροντα. Ο Νόμος ούτος ούτε εκυρώθη, ούτε κατηργήθη.
+
+Άρθρον μόνον Η διάταξις του άρθρου 1 του Α.Ν. 2432/1940 «περί καθορισμού ορίου ηλικίας επί των υπαλλήλων Εταιρειών διαχειριζομένων δημόσια συμφέροντα» ή καθορίζουσα ως όριον ηλικίας των υπαλλήλων τούτων το 62ον έτος τροποποιείται, καθοριζομένου ως ορίου ηλικίας του 65ου έτους συμπεπληρωμένου. Δια τα μέλη της διευθύνσεως της Εταιρείας Διαχειρίσεως Υπεγγύων Προσόδων βλ. Νόμ. 1834/1944 εν τόμω 26. Σελ. 85 Εταιρείες διαχειριζόμενες δημόσια συμφέροντα 12.Β.δ.5
