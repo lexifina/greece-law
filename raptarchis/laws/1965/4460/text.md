@@ -1,0 +1,7 @@
+# ν. 4460/1965: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+12. ΝΟΜΟΣ υπ’ αριθ. 4460 της 3/17 Απρ. 1965 (ΦΕΚ Α΄ 65) Περί κυρώσεως των από 17.12.1963 και υπ’ αριθ. 1991 Α και Β (ΧV III) αποφάσεων της Γενικής Συνελεύσεως του Οργανισμού Ηνωμένων Εθνών, «περί τροποποιήσεως ενίων διατάξεων του Καταστατικού Χάρτου των Ηνωμένων Εθνών».
+
+Άρθρον μόνον.-Κυρούνται και έχουσι πλήρη ισχύν Νόμου αι από 17-12-63 υπ’ αριθ. 1991 Α και Β (ΧVIII) αποφάσεις της Γενικής Συνελεύσεως του Οργανισμού Ηνωμένων Εθνών περί τροποποιήσεως των άρθρ. 23, 27 και 61 του Καταστατικού Χάρτου των Ηνωμένων Εθνών του υπογραφέντος εν Αγίω Φραγκίσκω την 266-1945 και κυρωθέντος δια του υπ’ αριθ. 585/29-91945 Α. Νόμου, ης αποφάσεως το κείμενον έπεται εν αγγλικώ κειμένω και εν ελληνική μεταφράσει.
