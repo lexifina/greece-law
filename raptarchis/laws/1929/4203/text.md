@@ -1,0 +1,7 @@
+# ν. 4203/1929: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+19. ΝΟΜΟΣ 4203 της 16/20 Ιουλ. 1929 Περί καταργήσεως του Ν.Δ. της 19 Αυγ. 1924, του Ν.Δ. της 30 Σεπτ. 1924 και του Ν.Δ. της 14 Νοεμ. 1925.
+
+Άρθρον μόνον.-Καταργούνται α) το Ν.Δ. της 19 Αυγ. 1924 περί αντικαταστάσεως του άρθρου 34 του Νόμ. ΤΟΔ΄/1871, ως ετροποποιήθη υπό του Νόμ. ΥΙΕ΄/1871, ως συνεπληρώθη δια του από 8 Μαρτ. 1923 Ν.Δ., β) το Ν.Δ. της 30 Σεπτ. 1924 περί προσθήκης εις το από 19 Αυγ. ε.ε.Ν.Δ/μα περί αντικαταστάσεως του άρθρ. 34 του Νόμ. ΤΟΔ΄/1871 κλπ. και γ) το Ν.Δ. της 14 Νοεμ. 1925 περί αμνηστείας ληστών φονευόντων ληστήν κλπ. παραμενουσών μόνον εν ισχύϊ των διατάξεων των παραγράφων δευτέρας και τρίτης του Ν.Δ. της 30 Σεπτ. 1924, τροποποιουμένων ως εξής: (Ακολουθούν διατάξεις προσωρινής ισχύος).
