@@ -1,0 +1,7 @@
+# ν. 529/1943: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+23. ΝΟΜΟΣ υπ' αριθ. 529 της 26/26 Αυγ. 1943 Περί επανακτήσεως της συντάξεως συζύγων φονευθέντων ή εξαφανισθέντων εν πολέμω αξιωματικών.
+
+Άρθρον μόνον.-Σύζυγοι φονευθέντων ή εξαφανισθέντων εν πολέμω αξιωματικών συνταξιοδοτηθείσαι κατά το παρελθόν και απωλέσασαι την σύνταξίν των, λόγω μεταγενεστέρου γάμου, επανακτώσιν από της δικαστικής λύσεως του νέου γάμου την σύνταξιν του πρώτου συζύγου και διατηρούσι ταύτην εφ' όσον διατελούσι διεζευγμέναι ή εν χηρεία και δεν λαμβάνουσιν ετέραν σύνταξιν δι' άλλην αιτίαν. Η ισχύς του παρόντος νόμου συντακτικού χαρακτήρος και περιεχομένου άρχεται από της δημοσιεύσεώς της εις την Εφημερίδα της Κυβερνήσεως. Εκυρώθη δια της υπ' αριθμόν 290/1946 Πράξεως Υπουργικού Συμβουλίου. Σελ. 150(α) Τεύχος Ε12-Σελ. 30
