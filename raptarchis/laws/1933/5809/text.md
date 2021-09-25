@@ -1,0 +1,5 @@
+# ν. 5809/1933: consolidated text (Raptarchis)
+
+<!-- Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day. -->
+
+16. ΝΟΜΟΣ 5809 της 27 Σεπτ./5 Οκτ. 1933 Περί κυρώσεως του από 22 Δεκ. 1932 Α.Νόμου «περί τροποποιήσεως και συμπληρώσεως των νόμων περί αγοράς και πωλήσεως συναλλάγματος επί του εξωτερικού». Άρθρον πρώτον.-(Κυρούται ο Α.Ν. της 22/22 Δεκ. 1932 ανωτ. αριθ. 15). Σελ. 37 Προστασία του Νομίσματος 26.Β.α.12-16 Άρθρον δεύτερον και τρίτον.-(Προστίθενται δύο εδάφια εις το άρθρ. 4 του Α.Ν. της 22/22 Δεκ. 1932, ανωτ. αριθ. 15).
