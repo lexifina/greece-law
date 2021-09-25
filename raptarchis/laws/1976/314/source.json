@@ -1,0 +1,25 @@
+{
+  "act": "ν. 314/1976",
+  "year": 1976,
+  "number": 314,
+  "title": "Περί κυρώσεως της υπογραφείσης εν Βρυξέλλαις Διεθνούς Συμβάσεως «περί Αστικής Ευθύνης συνεπεία ζημιών εκ ρυπάνσεως υπό πετρελαίου, 1969 και ρυθμίσεως συναφών θεμάτων. Τροποποιήθηκε από την 3221.2/4/93/9-31 Δεκ. 1993 (ΦΕΚ Β΄ 963) απόφ. Υπ. Οικ. και Εμπορ. Ναυτιλίας & το Π.Δ. 197/30 Μαΐου 13 Ιουν. 199",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "test",
+      "row": 3578,
+      "volume_label": 45
+    }
+  ],
+  "enacted_header": "της 4/5Μαΐου 1976 (ΦΕΚ Α΄ 106)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 97,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
