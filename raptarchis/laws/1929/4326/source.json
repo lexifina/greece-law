@@ -1,0 +1,25 @@
+{
+  "act": "ν. 4326/1929",
+  "year": 1929,
+  "number": 4326,
+  "title": "Περί εθελοντών οπλιτών. Τροποποιηθείς δια των: α)Νόμ. 5162 της 14/18 Ιουλ. 1931 περί τροποποιήσεως του Νόμ. 4326. Σελ. 1186 β)Νόμ. 5523 της 3/11 Ιουν. 1932 περί τροποποιήσεως του Νόμ. 4326, γ)Α.Ν. 6/6 Ιουν. 1935 (ΦΕΚ Α΄ 238) περί εθελοντών οπλιτών, εκωδικοποιήθη μετ’ αυτών δια του δ)Β.Δ 29 Νοεμ. 193",
+  "kind": "consolidation",
+  "source_copy": "Raptarchis via Greek_Legal_Code (huggingface.co/datasets/AI-team-UoA/greek_legal_code)",
+  "dataset_version": "Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442)",
+  "dataset_rows": [
+    {
+      "split": "validation",
+      "row": 4545,
+      "volume_label": 26
+    }
+  ],
+  "enacted_header": "της 2/14 Αυγ. 1929 (ΦΕΚ Α΄ 281)",
+  "version_date": "2021-09-25",
+  "version_date_basis": "publication day of the dataset version; the compilation day is not stated",
+  "text": "Consolidated text as compiled by Raptarchis (Μόνιμος Κώδικας Νομοθεσίας «Ραπτάρχης»), as distributed in Greek_Legal_Code v1.0.0 (AI-team-UoA, CC BY 4.0; Zenodo 10.5281/zenodo.5528002, published 2021-09-25; HF AI-team-UoA/greek_legal_code @ de0fdb3442). Not the text as enacted: the codification keeps the provisions it files under one subject, restates amended ones and replaces others with its own editorial notes in parentheses, e.g. «(Αντικαθίσταται ...)», «(Καταργήθηκε ...)», «(ανωτ. αριθ. ...)», «(τόμ. ... σελ. ...)»; these notes are Raptarchis's, kept as they are. The day the compilation reflects is not stated, so the version is dated by the dataset's publication day.",
+  "text_check": {
+    "greek_words": 85,
+    "known_ratio": 1.0
+  },
+  "licence": "CC BY 4.0 (dataset); the legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5)"
+}
