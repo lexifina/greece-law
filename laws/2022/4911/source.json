@@ -1,0 +1,36 @@
+{
+  "year": 2022,
+  "number": 4911,
+  "url": "https://api.et.gr/apiLAW/1/2022/4911/pdf",
+  "source_sha256": "38d0e4d53bad261c3aa772fa7ee57f14499eabf74587b6e7db55db074c28bc06",
+  "published": "2022-03-16",
+  "in_force": "2022-03-16",
+  "clause": "Η ισχύς του παρόντος αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και της Συμφωνίας που κυρώνεται από την πλήρωση των προϋποθέσεων της παρ.",
+  "in_force_general_day": false,
+  "pages": 20,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 1976,
+    "known_ratio": 0.9808,
+    "junk_ratio": 0.0019,
+    "unreadable_pages": [],
+    "law_pages": 34,
+    "glyph_decoded_pages": {
+      "10": "arial.ttf",
+      "11": "arial.ttf",
+      "12": "arial.ttf",
+      "13": "arial.ttf",
+      "14": "arial.ttf",
+      "15": "arial.ttf",
+      "16": "arial.ttf",
+      "17": "arial.ttf",
+      "18": "arial.ttf",
+      "19": "arial.ttf"
+    },
+    "odd_ratio": 0.0
+  }
+}
