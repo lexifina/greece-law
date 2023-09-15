@@ -1,0 +1,43 @@
+{
+  "year": 2023,
+  "number": 5050,
+  "url": "https://api.et.gr/apiLAW/1/2023/5050/pdf",
+  "source_sha256": "5ee09ea5516ba7691459b401bb3007aaadce4be56f5243f5a3c95e2a35ed71b2",
+  "published": "2023-09-15",
+  "in_force": "2023-09-15",
+  "clause": "Η ισχύς του παρόντος αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και της Συμφωνίας Έδρας, που κυρώνεται, από την πλήρωση των προϋποθέσεων της παρ.",
+  "in_force_general_day": false,
+  "pages": 36,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 4231,
+    "known_ratio": 0.9844,
+    "junk_ratio": 0.0,
+    "unreadable_pages": [],
+    "law_pages": 34,
+    "glyph_decoded_pages": {
+      "17": "arial.ttf",
+      "18": "arial.ttf",
+      "19": "arial.ttf",
+      "20": "arial.ttf",
+      "21": "arial.ttf",
+      "22": "arial.ttf",
+      "23": "arial.ttf",
+      "24": "arial.ttf",
+      "25": "arial.ttf",
+      "26": "arial.ttf",
+      "27": "arial.ttf",
+      "28": "arial.ttf",
+      "29": "arial.ttf",
+      "30": "arial.ttf",
+      "31": "arial.ttf",
+      "32": "arial.ttf",
+      "33": "arial.ttf"
+    },
+    "odd_ratio": 0.0
+  }
+}
