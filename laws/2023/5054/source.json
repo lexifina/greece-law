@@ -1,0 +1,38 @@
+{
+  "year": 2023,
+  "number": 5054,
+  "url": "https://api.et.gr/apiLAW/1/2023/5054/pdf",
+  "source_sha256": "996b38be9c2801d3d54b4862322c82660b70931a98ccd40e4638ad8c3de6b84c",
+  "published": "2023-09-28",
+  "in_force": "2023-09-28",
+  "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως και του Πρόσθετου Πρωτοκόλλου που κυρώνεται από την πλήρωση των προϋποθέσεων της παρ.",
+  "in_force_general_day": false,
+  "pages": 16,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 2120,
+    "known_ratio": 0.9849,
+    "junk_ratio": 0.0,
+    "unreadable_pages": [],
+    "law_pages": 14,
+    "glyph_decoded_pages": {
+      "2": "calibri.ttf",
+      "3": "calibri.ttf",
+      "4": "calibri.ttf",
+      "5": "calibri.ttf",
+      "6": "calibri.ttf",
+      "7": "calibri.ttf",
+      "8": "calibri.ttf",
+      "9": "calibri.ttf",
+      "10": "calibri.ttf",
+      "11": "calibri.ttf",
+      "12": "calibri.ttf",
+      "13": "calibri.ttf"
+    },
+    "odd_ratio": 0.0
+  }
+}
