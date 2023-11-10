@@ -1,0 +1,29 @@
+{
+  "year": 2023,
+  "number": 5065,
+  "url": "https://api.et.gr/apiLAW/1/2023/5065/pdf",
+  "source_sha256": "aed898350a0da9ed10dddd2c7552633f5dee1961efdcd65a954df2189f76f009",
+  "published": "2023-11-10",
+  "in_force": "2023-11-10",
+  "clause": null,
+  "in_force_general_day": false,
+  "pages": 4,
+  "images": [],
+  "text": "PDF text layer from the law heading to the promulgation line, as published (page breaks as form feeds; running heads and page numbers removed; images not extracted)",
+  "terms": "National Printing Office (search.et.gr / api.et.gr) terms: personal, non-commercial use. The texts are official acts of the Greek State, excluded from copyright (ν. 2121/1993 άρθρο 2 παρ. 5); used here with that disclosure (Alan, 2026-11-15).",
+  "text_encoding_glyphs": "on the pages listed, the PDF font has no character map and its text layer gives glyph numbers; they were mapped back to letters through the glyph order of the standard font named (page: font)",
+  "text_check": {
+    "encoding": "unicode",
+    "greek_words": 380,
+    "known_ratio": 0.9789,
+    "junk_ratio": 0.0001,
+    "unreadable_pages": [],
+    "law_pages": 19,
+    "glyph_decoded_pages": {
+      "1": "tahoma.ttf",
+      "2": "tahoma.ttf",
+      "3": "tahoma.ttf"
+    },
+    "odd_ratio": 0.0
+  }
+}
