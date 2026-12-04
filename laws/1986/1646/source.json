@@ -6,10 +6,10 @@
   "source": "https://www.e-nomothesia.gr/kat-athlitismos/n-1646-1986.html",
   "source_copy": "e-nomothesia.gr",
   "source_page_sha256": "bd50284169a21eedbd34e9a1e7804aac49046ddc8ae27e8753c29009654005d5",
-  "official": "ΦΕΚ Α΄ 138/1986-09-10",
+  "official": "ΦΕΚ Α΄ 138/1986-09-18",
   "official_pdf": "https://api.et.gr/apiLAW/1/1986/1646/pdf",
-  "published": "1986-09-10",
-  "in_force": "1986-09-10",
+  "published": "1986-09-18",
+  "in_force": "1986-09-18",
   "in_force_basis": "commencement article: from publication in the Gazette; some provisions name their own day",
   "clause": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως εκτός αν ορίζεται διαφορετικά από άλλες διατάξεις του.",
   "in_force_general_day": true,
@@ -19,5 +19,16 @@
     "known_ratio": 0.9908,
     "junk_ratio": 0.0
   },
-  "terms": "Official legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5); the copy is e-nomothesia.gr's transcription of the Gazette text."
+  "terms": "Official legislative texts are not protected by copyright (ν. 2121/1993, άρθρο 2 παρ. 5); the copy is e-nomothesia.gr's transcription of the Gazette text.",
+  "corrections": [
+    {
+      "on": "2026-12-04",
+      "was": {
+        "official": "ΦΕΚ Α΄ 138/1986-09-10",
+        "published": "1986-09-10",
+        "in_force": "1986-09-10"
+      },
+      "why": "The National Printing Office's index (search.et.gr) dates ΦΕΚ Α΄ 138/1986 18 September 1986; the e-nomothesia.gr page title gave 10 September 1986. The law commences on publication, so in_force moves with it. (The original commit stays dated 1986-09-10.)"
+    }
+  ]
 }
