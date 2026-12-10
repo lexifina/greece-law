@@ -159,7 +159,7 @@ def main() -> None:
         'slug': 'nomos-5067-2023', 'short': 'ν. 5067/2023', 'title': laws['n-5067-2023']['title'],
         'url': FL.fek_url(2023, 189), 'first_law': 'n-5067-2023', 'earlier_laws': [], 'versions': versions}],
         'applies': [], 'decisions': decisions,
-        'ai_use': ['ν. 5067/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote '
+        'ai_use': ['ν. 5067/2023 part: none. No model wrote or altered legal text; a model wrote '
                    'parse_n5067.py, which reads every word from the Gazette PDFs.']}
     out = Path(os.environ.get('GR_OUT', OUT))
     tmp = out.with_suffix('.json.tmp')

@@ -194,100 +194,100 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code with Claude Opus 5.5 (claude-opus-5-5) wrote Lexifina's code and the README, and compared the diffs with the resolutions by reading them. No model output is used as legal text, and no model runs at data-build or git-build time.
-- ν. 4624/2019 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDFs.
-- ν. 5160/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDFs.
-- ν. 3471/2006 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDFs.
-- ν. 5178/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5188/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5202/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5232/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5214/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5220/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5255/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5261/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5176/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5226/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5229/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5237/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5258/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5263/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5253/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5173/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5058/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5066/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5194/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5067/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDFs.
-- ν. 5215/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5212/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5121/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5170/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5111/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5113/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5216/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5023/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5025/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5142/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5131/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5073/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5029/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5075/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5130/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5128/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5057/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5256/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5179/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5218/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5061/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4998/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4995/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4947/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4967/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4800/2021 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5001/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4985/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4672/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5252/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5044/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4937/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4666/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4996/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4703/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4767/2021 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4950/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4960/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4924/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5122/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5063/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4780/2021 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4955/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4713/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4734/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5053/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5089/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 5123/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4654/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which reads every word from the Gazette PDF.
-- ν. 4965/2022 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4792/2021 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5107/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5028/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5172/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4770/2021 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5161/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4686/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4680/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 4735/2020 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5134/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5164/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5195/2025 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5027/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5090/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
-- ν. 5036/2023 part: none. No model wrote or altered legal text; a model (Claude) wrote Lexifina's code, which read every word from the Gazette PDFs.
+- An AI model wrote Lexifina's code and the README, and compared the diffs with the resolutions by reading them. No model output is used as legal text, and no model runs at data-build or git-build time.
+- ν. 4624/2019 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDFs.
+- ν. 5160/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDFs.
+- ν. 3471/2006 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDFs.
+- ν. 5178/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5188/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5202/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5232/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5214/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5220/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5255/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5261/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5176/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5226/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5229/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5237/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5258/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5263/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5253/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5173/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5058/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5066/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5194/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5067/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDFs.
+- ν. 5215/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5212/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5121/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5170/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5111/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5113/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5216/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5023/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5025/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5142/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5131/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5073/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5029/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5075/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5130/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5128/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5057/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5256/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5179/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5218/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5061/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4998/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4995/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4947/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4967/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4800/2021 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5001/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4985/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4672/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5252/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5044/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4937/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4666/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4996/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4703/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4767/2021 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4950/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4960/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4924/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5122/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5063/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4780/2021 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4955/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4713/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4734/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5053/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5089/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 5123/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4654/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which reads every word from the Gazette PDF.
+- ν. 4965/2022 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4792/2021 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5107/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5028/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5172/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4770/2021 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5161/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4686/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4680/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 4735/2020 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5134/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5164/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5195/2025 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5027/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5090/2024 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
+- ν. 5036/2023 part: none. No model wrote or altered legal text; a model wrote Lexifina's code, which read every word from the Gazette PDFs.
 - none: rule-based selection and parsing; no model output is used as legal text.

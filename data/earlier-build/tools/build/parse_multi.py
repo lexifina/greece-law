@@ -555,7 +555,7 @@ def build(part_name: str, slug: str, y: int, n: int, law: int, desc: str, steps:
     part['decisions'] += ([f'Parse log: {l}' for l in LOG] + [f'Restated wording: {l}' for l in DIFFS]
                           + [f'Reading the restatement: {l}' for l in SPLITS]
                           + [f'Layout: {l}' for l in LAYOUT])
-    part['ai_use'] = [f'ν. {law}/{y} part: none. No model wrote or altered legal text; a model (Claude) wrote '
+    part['ai_use'] = [f'ν. {law}/{y} part: none. No model wrote or altered legal text; a model wrote '
                       'parse_single.py and parse_multi.py, which read every word from the Gazette PDFs.']
     QFIX, ITEM_SPLIT = None, False
     return part

@@ -591,7 +591,7 @@ DECISIONS = [
 ]
 
 AI_USE = [
-    'Claude Code with Claude Opus 5.5 (claude-opus-5-5) wrote fetch.py and parse.py and the README, and compared '
+    'An AI model wrote fetch.py and parse.py and the README, and compared '
     'the diffs with the resolutions by reading them. No model output is used as legal text, and no model runs at '
     'data-build or git-build time: 0 model calls in parse.py.',
 ]

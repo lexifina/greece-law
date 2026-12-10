@@ -1049,7 +1049,7 @@ def main(argv: list[str]) -> None:
         }],
         'applies': [],
         'decisions': decisions,
-        'ai_use': ['ν. 4624/2019 part: none. No model wrote or altered legal text; a model (Claude) wrote '
+        'ai_use': ['ν. 4624/2019 part: none. No model wrote or altered legal text; a model wrote '
                    'parse_n4624.py, which reads every word from the Gazette PDFs.'],
     }
     OUT.parent.mkdir(exist_ok=True)

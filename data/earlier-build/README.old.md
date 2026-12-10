@@ -240,13 +240,13 @@ The author of a commit is what made the change, with an e-mail address that cann
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 The source is the Government Gazette: each law and each amending law is read from its own ΦΕΚ issue (PDF). `tools/fetch.py` collects those issues and `tools/parse.py` reads them into the corpus; ν. 4624/2019 has its own pair, `tools/fetch_n4624.py` and `tools/parse_n4624.py`.
 
 The PDFs' own text layer is read with PyMuPDF, two columns per page, with no OCR. The 2001 issue's legacy Greek font encoding is mapped back to Unicode. Latin look-alike letters inside Greek words (but not Latin words joined to Greek ones, such as gov.gr-ΕΨΠ), numeral signs, quotes, dashes and line-end hyphens are normalised once. A soft hyphen that the text layer holds inside a line (a word break the typesetter did not use, as in «οργανικές» in ν. 5179/2025) is dropped and the word joined; every real hyphen stays. Where an issue prints no opening quotation mark for an article it adds to another law (ν. 4960/2022 art. 17), the text is read as quoted up to the closing mark; lines an Annex prints in Latin script (the calibre names in ν. 4924/2022) are kept as printed, each on its own line.
 
-No AI model wrote or changed legal text. Claude Opus 5.5 wrote the scripts and chose the sources; see `REPRODUCE.md`.
+No AI model wrote or changed legal text. An AI model wrote the scripts and chose the sources; see `REPRODUCE.md`.
 
 ## Sources
 

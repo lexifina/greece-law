@@ -313,7 +313,7 @@ def main() -> None:
         'slug': 'nomos-5160-2024', 'short': 'ν. 5160/2024', 'title': laws['n-5160-2024']['title'],
         'url': FL.fek_url(2024, 195), 'first_law': 'n-5160-2024', 'earlier_laws': [], 'versions': versions}],
         'applies': [], 'decisions': decisions,
-        'ai_use': ['ν. 5160/2024 part: none. No model wrote or altered legal text; a model (Claude) wrote '
+        'ai_use': ['ν. 5160/2024 part: none. No model wrote or altered legal text; a model wrote '
                    'parse_n5160.py, which reads every word from the Gazette PDFs.']}
     tmp = OUT.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(part, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')

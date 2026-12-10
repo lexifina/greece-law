@@ -575,7 +575,7 @@ def single_part(part_name: str, slug: str, y: int, n: int, law: int, desc: str) 
                 'Units are articles (art-NNN), as in the other Greek parts: the headings that open an article, '
                 '"Άρθρο N", its title, then one paragraph or item per line. Annexes and signatures are not units.',
             ],
-            'ai_use': [f'ν. {law}/{y} part: none. No model wrote or altered legal text; a model (Claude) wrote '
+            'ai_use': [f'ν. {law}/{y} part: none. No model wrote or altered legal text; a model wrote '
                        'parse_single.py, which reads every word from the Gazette PDF.'],
         }
         return part, f'{part_name}: ν. {law}/{y}, {len(units)} articles, from {pub}; clause in {last_art}: {clause[:90]}'
